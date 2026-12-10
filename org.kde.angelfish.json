@@ -80,8 +80,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/angelfish-26.08.3.tar.xz",
-                    "sha256": "97a937d8710a2a15e63bbd7f5332fc2a3682f631c35917b4af9fed3d6919e7f4",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/angelfish-26.12.0.tar.xz",
+                    "sha256": "721046c01ede7683ac07227e6782321de762202c69eeb91b483e65b0b3a1607d",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
